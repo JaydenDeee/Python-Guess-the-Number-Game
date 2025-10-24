@@ -1,8 +1,6 @@
 def main():
-    print()
-    print()
     range_num = int(input("Welcome to 'Guess the Number'! Please enter the maximum number for the range: "))
-    # Fix: Use f-string for proper string formatting
+    
     guess = int(input(f"pick a number from one to {range_num}!"))
 
     import random
@@ -14,4 +12,5 @@ def main():
     print("Congratulations! You guessed the number.")
 
 if __name__ == "__main__":
+
     main()
